@@ -1,6 +1,6 @@
-# App Tickets
+# DataTicket
 
-App Tickets es una solución integral para la gestión, digitalización y control de gastos mediante el escaneo de tickets y facturas. Utiliza Inteligencia Artificial para la extracción automática de datos, simplificando la contabilidad personal y empresarial.
+DataTicket es una solución integral para la gestión, digitalización y control de gastos mediante el escaneo de tickets y facturas. Utiliza Inteligencia Artificial para la extracción automática de datos, simplificando la contabilidad personal y empresarial.
 
 ## Descripción General
 ¿Qué hace? 
