@@ -8,7 +8,7 @@ La aplicación permite a los usuarios capturar imágenes de sus tickets físicos
 
 - **Entradas:** Imágenes de tickets/facturas (Cámara o Galería), datos de autenticación de usuario, filtros de búsqueda y fechas.
 - **Salidas:** Información detallada del ticket (JSON procesado), gráficos estadísticos de gastos, historial exportable y notificaciones de estado.
-- **Caso de uso:** Empleados que necesitan reportar gastos de viaje de forma rápida y supervisores que requieren validar y monitorizar el presupuesto de su equipo en tiempo real.
+- **Caso de uso:** Empleados que necesitan reportar gastos de viaje de forma rápida, siendo una aplicación de campo bastante básica.
 
 ## Requisitos del Sistema
 Para ejecutar y desarrollar este proyecto, se recomiendan las siguientes especificaciones:
