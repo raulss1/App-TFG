@@ -50,11 +50,6 @@ fun MainScreen(viewModel: MainViewModel = viewModel()) {
     }
 
     Scaffold(
-        topBar = {
-            if (showBars) {
-                MyTopHeader(title = "App Tickets")
-            }
-        },
         bottomBar = {
             if (showBars) {
                 MyBottomNavBar(navController)
