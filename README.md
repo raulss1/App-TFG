@@ -4,7 +4,6 @@
 
 [![ULPGC](https://img.shields.io/badge/ULPGC-TFG%202025--2026-004B97)](https://www.ulpgc.es/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
-[![Angular](https://img.shields.io/badge/Frontend-Angular%2018-DD0031?logo=angular)](https://angular.dev/)
 [![Kotlin](https://img.shields.io/badge/Mobile-Kotlin%20%2F%20Compose-7F52FF?logo=kotlin)](https://kotlinlang.org/)
 [![Docker](https://img.shields.io/badge/Docker-Supported-2496ED?logo=docker)](https://www.docker.com/)
 
@@ -18,7 +17,7 @@
 
 Este repositorio contiene el código fuente del siguiente **Trabajo de Fin de Grado (TFG)**:
 
-> **Sistema de digitalización y gestión automatizada de tickets de gastos mediante Inteligencia Artificial**
+> **Sistema de digitalización y gestión automatizada de tickets mediante Inteligencia Artificial**
 
 | | |
 |---|---|
@@ -33,7 +32,7 @@ Este repositorio contiene el código fuente del siguiente **Trabajo de Fin de Gr
 |------|--------|
 | Raúl Sánchez | https://github.com/raulss1 |
 
-### Directores
+### Tutores
 
 | Nombre |
 |------|
