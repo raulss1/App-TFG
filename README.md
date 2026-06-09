@@ -23,7 +23,7 @@ Este repositorio contiene el código fuente del siguiente **Trabajo de Fin de Gr
 | | |
 |---|---|
 | **Universidad** | [Universidad de Las Palmas de Gran Canaria (ULPGC)](https://www.ulpgc.es/) |
-| **Titulación** | Grado en Ingeniería Informática (*Bachelor's Degree in Computer Engineering*) |
+| **Titulación** | Grado en Ingeniería Informática |
 | **Escuela** | Escuela de Ingeniería Informática (EII) |
 | **Curso académico** | 2025–2026 |
 
@@ -31,7 +31,7 @@ Este repositorio contiene el código fuente del siguiente **Trabajo de Fin de Gr
 
 | Nombre | GitHub |
 |------|--------|
-| Raúl Sánchez | [@tu-usuario-de-github](https://github.com/raulss1) |
+| Raúl Sánchez | https://github.com/raulss1 |
 
 ### Directores
 
