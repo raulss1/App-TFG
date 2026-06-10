@@ -49,7 +49,7 @@ Aplicación móvil nativa diseñada para la digitalización ágil y el reporte i
 
 ### Demostración del Ecosistema
 
-[![Ver demostración en YouTube](https://img.youtube.com/vi/SsOZV9E0LG0/maxresdefault.jpg)]((https://www.youtube.com/watch?v=SsOZV9E0LG0))
+[![Ver demostración en YouTube](https://img.youtube.com/vi/SsOZV9E0LG0/maxresdefault.jpg)](https://www.youtube.com/watch?v=SsOZV9E0LG0)
 
 - **Capacidades Principales:**
   - **Captura Fotográfica Optimizada:** Integración con la cámara del dispositivo y la galería nativa para la adquisición limpia de imágenes de tickets y facturas.
