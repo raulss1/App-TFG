@@ -47,6 +47,10 @@ Aplicación móvil nativa diseñada para la digitalización ágil y el reporte i
 
 **DataTicket Móvil** prioriza la portabilidad y la inmediatez. Está diseñada como una herramienta nativa reactiva que aprovecha las capacidades de hardware del dispositivo móvil para simplificar la primera fase del flujo de gestión de gastos.
 
+### Demostración del Ecosistema
+
+[![Ver demostración en YouTube](https://img.youtube.com/vi/SsOZV9E0LG0/maxresdefault.jpg)]((https://www.youtube.com/watch?v=SsOZV9E0LG0))
+
 - **Capacidades Principales:**
   - **Captura Fotográfica Optimizada:** Integración con la cámara del dispositivo y la galería nativa para la adquisición limpia de imágenes de tickets y facturas.
   - **Sincronización Asíncrona:** Envío eficiente de payloads multimedia (`multipart/form-data`) hacia la API e interpretación del JSON estructurado devuelto por el módulo de IA.
