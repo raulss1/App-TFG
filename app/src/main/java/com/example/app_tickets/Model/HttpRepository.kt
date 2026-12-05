@@ -143,7 +143,7 @@ class HttpRepository(
     suspend fun createGroup(name: String): Response<Any> = api.createGroup(GroupNameBody(name))
 
     suspend fun inviteMember(email: String, groupUuid: String): Response<Any> =
-        api.inviteMember(InviteMemberBody(email, groupUuid))
+        api.inviteMember(InviteMemberBody(groupUuid = groupUuid, email = email))
 
     suspend fun getSupervisorDashboard(): Response<Any> = api.getSupervisorDashboard()
 
