@@ -3,7 +3,6 @@
 <div align="center">
 
 [![ULPGC](https://img.shields.io/badge/ULPGC-TFG%202025--2026-004B97)](https://www.ulpgc.es/)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
 [![Kotlin](https://img.shields.io/badge/Mobile-Kotlin%20%2F%20Compose-7F52FF?logo=kotlin)](https://kotlinlang.org/)
 [![Docker](https://img.shields.io/badge/Docker-Supported-2496ED?logo=docker)](https://www.docker.com/)
 
