@@ -4,7 +4,6 @@
 
 [![ULPGC](https://img.shields.io/badge/ULPGC-TFG%202025--2026-004B97)](https://www.ulpgc.es/)
 [![Kotlin](https://img.shields.io/badge/Mobile-Kotlin%20%2F%20Compose-7F52FF?logo=kotlin)](https://kotlinlang.org/)
-[![Docker](https://img.shields.io/badge/Docker-Supported-2496ED?logo=docker)](https://www.docker.com/)
 [![CI](https://github.com/raulss1/App-TFG/actions/workflows/ci.yml/badge.svg)](https://github.com/raulss1/App-TFG/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
