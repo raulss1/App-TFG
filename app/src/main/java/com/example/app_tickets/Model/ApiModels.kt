@@ -104,10 +104,13 @@ data class LoginResponse(
 data class LoginBody(val username: String, val password: String)
 data class RegisterBody(val username: String, val firstName: String, val lastName: String, val email: String, val password1: String, val password2: String)
 data class YearBody(val year: Int)
-data class EmployeeYearBody(val userId: String, val year: Int)
+data class EmployeeYearBody(@SerializedName("user_id") val userId: String, val year: Int)
 data class ProfileInfoBody(val username: String, val first_name: String, val last_name: String)
 data class IdBody(val id: Int)
 data class GroupNameBody(val name: String)
-data class InviteMemberBody(val groupUuid: String, val email: String)
-data class GoogleLoginBody(val accessToken: String, val idToken: String)
+data class InviteMemberBody(@SerializedName("group_uuid") val groupUuid: String, val email: String)
+data class GoogleLoginBody(
+    @SerializedName("access_token") val accessToken: String,
+    @SerializedName("id_token") val idToken: String
+)
 data class KeyBody(val key: String)
