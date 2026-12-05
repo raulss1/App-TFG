@@ -5,6 +5,8 @@
 [![ULPGC](https://img.shields.io/badge/ULPGC-TFG%202025--2026-004B97)](https://www.ulpgc.es/)
 [![Kotlin](https://img.shields.io/badge/Mobile-Kotlin%20%2F%20Compose-7F52FF?logo=kotlin)](https://kotlinlang.org/)
 [![Docker](https://img.shields.io/badge/Docker-Supported-2496ED?logo=docker)](https://www.docker.com/)
+[![CI](https://github.com/raulss1/App-TFG/actions/workflows/ci.yml/badge.svg)](https://github.com/raulss1/App-TFG/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **DataTicket** es una plataforma integral para la digitalización y auditoría de gastos, combinando el procesamiento de lenguaje natural y visión artificial (LayoutLMv3) para la extracción automática de datos a partir de tickets y facturas.
 
@@ -117,3 +119,7 @@ Para realizar un despliegue de producción:
 2. Configurar `minifyEnabled true` en `build.gradle.kts` para ofuscación de código.
 3. Generar un Signed APK/Bundle desde `Build > Generate Signed Bundle / APK`.
 4. Asegurar que el backend Django tenga configurados correctamente los `ALLOWED_HOSTS` y el middleware de `CORS`.
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia [MIT](LICENSE).
